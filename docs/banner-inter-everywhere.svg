@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Inter Everywhere">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#282828"/><stop offset="1" stop-color="#31302f"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="260" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect x="40" y="34" width="12" height="12" rx="3" fill="#d3869b" opacity="0.75"/>
+    <rect x="58" y="34" width="12" height="12" rx="3" fill="#d3869b" opacity="0.35"/>
+    <rect x="76" y="34" width="12" height="12" rx="3" fill="#7caea3" opacity="0.55"/>
+    <g font-family="Inter, Segoe UI, DejaVu Sans, sans-serif">
+    <text x="70" y="91" font-size="19" font-weight="700" fill="#7caea3">TESTCORD / TYPE</text>
+    <text x="68" y="157" font-size="55" font-weight="700" fill="#f1e9da">Inter <tspan fill="#d3869b">Everywhere</tspan></text>
+    <text x="70" y="205" font-size="19" font-weight="700" fill="#d4be98">One typeface, from messages to code blocks.</text>
+    <g transform="translate(735 30)"><rect x="0" y="0" width="400" height="200" rx="18" fill="#31302f"/><rect width="400" height="200" rx="18" fill="none" stroke="#3c3836" stroke-width="3"/>
+    <text x="28" y="124" font-size="91" font-weight="700" fill="#d3869b">Aa</text><text x="192" y="90" font-size="37" font-weight="700" fill="#f1e9da">Inter</text><text x="194" y="128" font-size="22" font-weight="700" fill="#d4be98">0123456789</text>
+    </g></g>
+    <rect x="1" y="1" width="1198" height="258" rx="13" fill="none" stroke="#3c3836" stroke-width="2"/>
+  </g>
+</svg>

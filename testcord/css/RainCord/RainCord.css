@@ -3,3 +3,8 @@
 [class*="actionButtons"] [class*="button"]{color:var(--text-4)!important}
 [class*="actionButtons"] [class*="button"]:hover,[class*="actionButtons"] [class*="button"][aria-expanded="true"],[class*="actionButtons"] [class*="button"][aria-pressed="true"],[class*="actionButtons"] [class*="button"][class*="active"]{color:var(--text-2)!important}
 [class*="actionButtons"] svg path{fill:currentColor}
+
+
+/* local: inset the message hover highlight so it does not clip against the chat panel edges */
+#app-mount .messageListItem_SY_P2T{--message-background-hover:transparent;position:relative;isolation:isolate}
+#app-mount .messageListItem_SY_P2T:hover::before{content:"";position:absolute;inset:0 var(--gap);border-radius:var(--radius-md);background:var(--message-hover);pointer-events:none;z-index:-1}

@@ -15,7 +15,7 @@ Start with **RainCord** for a full [TestCord](https://github.com/TestcordDev/Tes
 
 | Preview | Mod | What it does | Release |
 |---|---|---|---|
-| <img src="media/preview/raincord-preview.png" width="320" alt="RainCord preview"> | [RainCord](testcord/css/RainCord/README.md) | A fork of [MochaCord](https://github.com/DavidHiFi/MochaCord) with local tweaks and extra snippets. | [⬇ v1.2.4](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/raincord-v1.2.4) |
+| <img src="media/preview/raincord-preview.png" width="320" alt="RainCord preview"> | [RainCord](testcord/css/RainCord/README.md) | A fork of [MochaCord](https://github.com/DavidHiFi/MochaCord) with local tweaks and extra snippets. | [⬇ v1.2.5](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/raincord-v1.2.5) |
 | <img src="media/preview/Centered-Typing-v2.gif" width="320" alt="Centered-Typing preview"> | [Centered-Typing](testcord/css/Centered-Typing/README.md) | Centers the typing indicator and hides dots. <br>Works best with RainCord. | [⬇ v1.3.1](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/centered-typing-v1.3.1) |
 | <img src="media/preview/radial-preview-v3.png" width="320" alt="Radial preview"> | [Radial Status + Square Rounded](testcord/css/Radial%20Status%20+%20Square%20Rounded/README.md) | Rounded square avatars with colored radial status rings. | [⬇ v1.2.3](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/radial-status-v1.2.3) |
 | <img src="media/preview/chat-preview-v2.png" width="320" alt="Chat Bubbles preview"> | [Chat Bubbles](testcord/css/Chat%20Bubbles/README.md) | SMS-style chat bubbles with rounded corners. | [⬇ v1.3.2](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/chat-bubbles-v1.3.2) |

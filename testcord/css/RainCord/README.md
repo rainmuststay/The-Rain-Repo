@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[All themes](../../../README.md) · [v1.2.4](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/raincord-v1.2.4)
+[All themes](../../../README.md) · [v1.2.5](https://github.com/rainmuststay/The-Rain-Repo/releases/tag/raincord-v1.2.5)
 
 </div>
 
